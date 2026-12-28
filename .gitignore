@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+binder
+runs/
+*.tmp
+*_v40.csv
+.DS_Store
